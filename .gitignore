@@ -1,0 +1,16 @@
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Output data
+output.json
+
+# System/ZIP files
+*.zip
+.DS_Store
